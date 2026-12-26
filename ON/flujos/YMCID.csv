@@ -6,10 +6,10 @@ ley,NY
 cupon_anual,9.0
 tipo_tasa,fija
 frecuencia,semestral
-fecha_emision,2021-06-30
+fecha_emision,2021-02-12
 fecha_vencimiento,2029-06-30
 valor_nominal,100
-tipo_amortizacion,Bullet (pago único al vencimiento)
+tipo_amortizacion,Amortización en 7 cuotas semestrales iguales (14.29% desde jun-2026 hasta jun-2029)
 meses_pago,6, 12
 minimo_operable,1
 # FLUJOS
@@ -23,10 +23,10 @@ fecha,interes,amortizacion
 2024-12-30,4.50,0.00
 2025-06-30,4.50,0.00
 2025-12-30,4.50,0.00
-2026-06-30,4.50,0.00
-2026-12-30,4.50,0.00
-2027-06-30,4.50,0.00
-2027-12-30,4.50,0.00
-2028-06-30,4.50,0.00
-2028-12-30,4.50,0.00
-2029-06-30,4.50,100.00
+2026-06-30,4.50,14.2857
+2026-12-30,3.8571,14.2857
+2027-06-30,3.2143,14.2857
+2027-12-30,2.5714,14.2857
+2028-06-30,1.9286,14.2857
+2028-12-30,1.2857,14.2857
+2029-06-30,0.6429,14.2858
