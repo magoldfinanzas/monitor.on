@@ -1,0 +1,31 @@
+# METADATOS
+emisor,Telecom Argentina S.A.
+ticker,TLCPD
+moneda,USD
+ley,NY
+cupon_anual,9.25
+tipo_tasa,fija
+frecuencia,semestral
+fecha_emision,2025-05-28
+fecha_vencimiento,2033-05-28
+valor_nominal,100
+tipo_amortizacion,Gradual (2 cuotas anuales de 50% en 2032 y 2033)
+meses_pago,5, 11
+# FLUJOS
+fecha,interes,amortizacion
+2025-11-28,4.625,0.00
+2026-05-28,4.625,0.00
+2026-11-28,4.625,0.00
+2027-05-28,4.625,0.00
+2027-11-28,4.625,0.00
+2028-05-28,4.625,0.00
+2028-11-28,4.625,0.00
+2029-05-28,4.625,0.00
+2029-11-28,4.625,0.00
+2030-05-28,4.625,0.00
+2030-11-28,4.625,0.00
+2031-05-28,4.625,0.00
+2031-11-28,4.625,0.00
+2032-05-28,4.625,50.00
+2032-11-28,2.3125,0.00
+2033-05-28,2.3125,50.00

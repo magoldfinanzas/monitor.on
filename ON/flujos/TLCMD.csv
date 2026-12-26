@@ -1,0 +1,29 @@
+# METADATOS
+emisor,Telecom Argentina S.A.
+ticker,TLCMD
+moneda,USD
+ley,NY
+cupon_anual,9.5
+tipo_tasa,fija
+frecuencia,semestral
+fecha_emision,2024-07-18
+fecha_vencimiento,2031-07-18
+valor_nominal,100
+tipo_amortizacion,Gradual (33%+33%+34% los últimos 3 años)
+meses_pago,1, 7
+# FLUJOS
+fecha,interes,amortizacion
+2025-01-18,4.75,0.00
+2025-07-18,4.75,0.00
+2026-01-18,4.75,0.00
+2026-07-18,4.75,0.00
+2027-01-18,4.75,0.00
+2027-07-18,4.75,0.00
+2028-01-18,4.75,0.00
+2028-07-18,4.75,0.00
+2029-01-18,4.75,0.00
+2029-07-18,4.75,33.00
+2030-01-18,3.1825,0.00
+2030-07-18,3.1825,33.00
+2031-01-18,1.615,0.00
+2031-07-18,1.615,34.00

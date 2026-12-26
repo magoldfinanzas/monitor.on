@@ -1,0 +1,31 @@
+# METADATOS
+emisor,Tecpetrol S.A.
+ticker,TTCAD
+moneda,USD
+ley,NY
+cupon_anual,7.625
+tipo_tasa,fija
+frecuencia,semestral
+fecha_emision,2025-01-22
+fecha_vencimiento,2033-01-22
+valor_nominal,100
+tipo_amortizacion,Gradual (33%+33%+34% los últimos 3 años)
+meses_pago,1, 7
+# FLUJOS
+fecha,interes,amortizacion
+2025-07-22,3.8125,0.00
+2026-01-22,3.8125,0.00
+2026-07-22,3.8125,0.00
+2027-01-22,3.8125,0.00
+2027-07-22,3.8125,0.00
+2028-01-22,3.8125,0.00
+2028-07-22,3.8125,0.00
+2029-01-22,3.8125,0.00
+2029-07-22,3.8125,0.00
+2030-01-22,3.8125,0.00
+2030-07-22,3.8125,0.00
+2031-01-22,3.8125,33.00
+2031-07-22,2.5544,0.00
+2032-01-22,2.5544,33.00
+2032-07-22,1.2962,0.00
+2033-01-22,1.2962,34.00

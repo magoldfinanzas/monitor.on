@@ -1,0 +1,31 @@
+# METADATOS
+emisor,Arcor S.A.I.C.
+ticker,RC1CD
+moneda,USD
+ley,NY
+cupon_anual,7.6
+tipo_tasa,fija
+frecuencia,semestral
+fecha_emision,2025-07-31
+fecha_vencimiento,2033-07-31
+valor_nominal,100
+tipo_amortizacion,Gradual (33%+33%+34% los últimos 3 años)
+meses_pago,1, 7
+# FLUJOS
+fecha,interes,amortizacion
+2026-01-31,3.80,0.00
+2026-07-31,3.80,0.00
+2027-01-31,3.80,0.00
+2027-07-31,3.80,0.00
+2028-01-31,3.80,0.00
+2028-07-31,3.80,0.00
+2029-01-31,3.80,0.00
+2029-07-31,3.80,0.00
+2030-01-31,3.80,0.00
+2030-07-31,3.80,0.00
+2031-01-31,3.80,0.00
+2031-07-31,3.80,33.00
+2032-01-31,2.546,0.00
+2032-07-31,2.546,33.00
+2033-01-31,1.292,0.00
+2033-07-31,1.292,34.00
