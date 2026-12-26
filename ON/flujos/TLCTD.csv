@@ -11,6 +11,7 @@ fecha_vencimiento,2036-01-20
 valor_nominal,100
 tipo_amortizacion,Gradual (2 cuotas anuales de 50% en 2035 y 2036)
 meses_pago,1, 7
+minimo_operable,1
 # FLUJOS
 fecha,interes,amortizacion
 2026-07-20,4.25,0.00

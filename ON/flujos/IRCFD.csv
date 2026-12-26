@@ -11,6 +11,7 @@ fecha_vencimiento,2028-06-22
 valor_nominal,100
 tipo_amortizacion,Amortización gradual los últimos 3 años (17.5%, 17.5%, 30%)
 meses_pago,6, 12
+minimo_operable,1
 # FLUJOS
 fecha,interes,amortizacion
 2026-06-22,2.844,17.50

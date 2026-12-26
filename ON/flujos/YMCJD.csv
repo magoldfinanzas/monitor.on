@@ -11,6 +11,7 @@ fecha_vencimiento,2033-09-30
 valor_nominal,100
 tipo_amortizacion,Amortización gradual los últimos 4 años (25% cada año desde 2030)
 meses_pago,3, 9
+minimo_operable,1
 # FLUJOS
 fecha,interes,amortizacion
 2022-03-30,3.50,0.00

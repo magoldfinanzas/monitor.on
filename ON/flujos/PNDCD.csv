@@ -11,6 +11,7 @@ fecha_vencimiento,2027-04-30
 valor_nominal,100
 tipo_amortizacion,Amortización gradual los últimos 2 años (20% + 20% + 20%)
 meses_pago,4, 10
+minimo_operable,1000
 # FLUJOS
 fecha,interes,amortizacion
 2021-10-30,2.281,0.00

@@ -11,6 +11,7 @@ fecha_vencimiento,2026-12-09
 valor_nominal,100
 tipo_amortizacion,Amortización gradual (33% + 33% + 34%)
 meses_pago,6, 12
+minimo_operable,
 # FLUJOS
 fecha,interes,amortizacion
 2022-12-12,32.722,0.00

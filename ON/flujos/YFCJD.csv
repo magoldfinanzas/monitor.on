@@ -11,6 +11,7 @@ fecha_vencimiento,2032-10-16
 valor_nominal,100
 tipo_amortizacion,Gradual (33%+33%+34% los últimos 3 años)
 meses_pago,4, 10
+minimo_operable,1000
 # FLUJOS
 fecha,interes,amortizacion
 2025-04-16,3.9375,0.00

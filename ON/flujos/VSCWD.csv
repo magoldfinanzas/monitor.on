@@ -11,6 +11,7 @@ fecha_vencimiento,2027-04-15
 valor_nominal,100
 tipo_amortizacion,Bullet (pago único al vencimiento)
 meses_pago,1, 4, 7, 10
+minimo_operable,
 # FLUJOS
 fecha,interes,amortizacion
 2026-01-15,1.51,0.00

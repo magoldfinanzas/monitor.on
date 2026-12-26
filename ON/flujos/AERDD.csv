@@ -11,6 +11,7 @@ fecha_vencimiento,2036-11-05
 valor_nominal,100
 tipo_amortizacion,Amortización trimestral (20 cuotas iguales de 5% desde 2032 hasta 2036)
 meses_pago,2, 5, 8, 11
+minimo_operable,1000
 # FLUJOS
 fecha,interes,amortizacion
 2027-05-05,4.00,0.00
