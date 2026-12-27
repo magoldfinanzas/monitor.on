@@ -1,0 +1,24 @@
+# METADATOS
+emisor,República Argentina
+ticker,GD30D
+moneda,USD
+ley,NY
+cupon_anual,0.75-1.75
+tipo_tasa,step-up
+frecuencia,semestral
+fecha_emision,2020-09-04
+fecha_vencimiento,2030-07-09
+valor_nominal,100
+tipo_amortizacion,Amortización semestral (1 cuota de 4% y 12 cuotas de 8% hasta jul-2030)
+meses_pago,1, 7
+minimo_operable,1
+# FLUJOS
+fecha,interes,amortizacion
+2027-01-09,0.24,8.00
+2027-07-09,0.21,8.00
+2028-01-09,0.42,8.00
+2028-07-09,0.35,8.00
+2029-01-09,0.28,8.00
+2029-07-09,0.21,8.00
+2030-01-09,0.14,8.00
+2030-07-09,0.07,8.00

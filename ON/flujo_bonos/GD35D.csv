@@ -1,0 +1,34 @@
+# METADATOS
+emisor,República Argentina
+ticker,GD35D
+moneda,USD
+ley,NY
+cupon_anual,4.125-5.0
+tipo_tasa,step-up
+frecuencia,semestral
+fecha_emision,2020-09-04
+fecha_vencimiento,2035-07-09
+valor_nominal,100
+tipo_amortizacion,Amortización semestral (10 cuotas de 10% desde ene-2031 hasta jul-2035)
+meses_pago,1, 7
+minimo_operable,1
+# FLUJOS
+fecha,interes,amortizacion
+2027-01-09,2.0625,0.00
+2027-07-09,2.0625,0.00
+2028-01-09,2.375,0.00
+2028-07-09,2.375,0.00
+2029-01-09,2.50,0.00
+2029-07-09,2.50,0.00
+2030-01-09,2.50,0.00
+2030-07-09,2.50,0.00
+2031-01-09,2.50,10.00
+2031-07-09,2.25,10.00
+2032-01-09,2.00,10.00
+2032-07-09,1.75,10.00
+2033-01-09,1.50,10.00
+2033-07-09,1.25,10.00
+2034-01-09,1.00,10.00
+2034-07-09,0.75,10.00
+2035-01-09,0.50,10.00
+2035-07-09,0.25,10.00

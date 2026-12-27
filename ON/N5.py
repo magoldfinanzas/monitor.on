@@ -126,11 +126,14 @@ def main():
                                                  item["df_flujos"]["flujo_total"], 
                                                  precio)
             if tir is not None:
+                hoy = pd.Timestamp(datetime.date.today())
+                vr = item["df_flujos"].loc[item["df_flujos"]["fecha"] > hoy, "amortizacion"].sum()
                 # Combinar metricas con metadatos
                 row = item["metadata"].copy()
                 row["TIR"] = round(tir, 2)
                 row["Duration"] = round(duration, 2)
                 row["Precio USD"] = precio
+                row["Valor Residual"] = round(float(vr), 2)
                 final_rows.append(row)
 
     if not final_rows:
@@ -141,7 +144,7 @@ def main():
 
     # 4. Crear grafico con Plotly
     # Definimos que columnas mostrar en el hover
-    hover_cols = sorted(list(metadata_keys)) + ["TIR", "Duration", "Precio USD"]
+    hover_cols = sorted(list(metadata_keys)) + ["TIR", "Duration", "Precio USD", "Valor Residual"]
     
     fig = px.scatter(
         df_final, 
@@ -165,7 +168,7 @@ def main():
     )
 
     print("\nResumen calculado:")
-    print(df_final[["Ticker", "TIR", "Duration", "Precio USD"]].to_string(index=False))
+    print(df_final[["Ticker", "TIR", "Duration", "Precio USD", "Valor Residual"]].to_string(index=False))
     
     print("\nAbriendo grafico interactivo en el navegador...")
     fig.show()

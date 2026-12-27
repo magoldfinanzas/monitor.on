@@ -1,0 +1,22 @@
+# METADATOS
+emisor,República Argentina
+ticker,AL29D
+moneda,USD
+ley,AR
+cupon_anual,1.0
+tipo_tasa,fija
+frecuencia,semestral
+fecha_emision,2020-09-04
+fecha_vencimiento,2029-07-09
+valor_nominal,100
+tipo_amortizacion,Amortización semestral (10 cuotas de 10% desde ene-2025 hasta jul-2029)
+meses_pago,1, 7
+minimo_operable,1
+# FLUJOS
+fecha,interes,amortizacion
+2027-01-09,0.30,10.00
+2027-07-09,0.25,10.00
+2028-01-09,0.20,10.00
+2028-07-09,0.15,10.00
+2029-01-09,0.10,10.00
+2029-07-09,0.05,10.00

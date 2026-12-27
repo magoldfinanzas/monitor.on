@@ -1,0 +1,22 @@
+# METADATOS
+emisor,República Argentina
+ticker,AN29D
+moneda,USD
+ley,AR
+cupon_anual,6.5
+tipo_tasa,fija
+frecuencia,semestral
+fecha_emision,2025-12-12
+fecha_vencimiento,2029-11-30
+valor_nominal,100
+tipo_amortizacion,Bullet (pago único al vencimiento)
+meses_pago,5, 11
+minimo_operable,1
+# FLUJOS
+fecha,interes,amortizacion
+2027-05-30,3.25,0.00
+2027-11-30,3.25,0.00
+2028-05-30,3.25,0.00
+2028-11-30,3.25,0.00
+2029-05-30,3.25,0.00
+2029-11-30,3.25,100.00

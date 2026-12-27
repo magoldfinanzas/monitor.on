@@ -4,7 +4,7 @@ from wsgiref.simple_server import make_server
 # IMPORTANTE: Aquí importamos la función desde el archivo ggal_ypf_solo.py
 from ggal_ypf_solo import obtener_datos_ratio
 from tech_stocks_solo import obtener_precios_tech, obtener_precios_tech_base100
-from ON.N5_solo import obtener_datos_on
+from ON.N5_solo import obtener_datos_on, obtener_datos_bonos
 
 # --- CONTROLADOR DEL SERVIDOR ---
 
@@ -62,6 +62,16 @@ def aplicacion_web(environ, responder):
         try:
             # Obtenemos solo la primera parte (los datos), ignorando las keys de metadatos
             datos, _ = obtener_datos_on()
+            responder('200 OK', headers)
+            return [json.dumps(datos).encode('utf-8')]
+        except Exception as e:
+            responder('500 Error', headers)
+            return [json.dumps({"error": str(e)}).encode('utf-8')]
+
+    elif path == '/api/bonos':
+        try:
+            # Obtenemos solo la lista de bonos soberanos, ignorando las keys de metadatos
+            datos, _ = obtener_datos_bonos()
             responder('200 OK', headers)
             return [json.dumps(datos).encode('utf-8')]
         except Exception as e:
