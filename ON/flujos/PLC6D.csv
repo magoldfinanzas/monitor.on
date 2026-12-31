@@ -1,0 +1,22 @@
+# METADATOS
+emisor,Pluspetrol S.A.
+ticker,PLC6D
+moneda,USD
+ley,AR
+cupon_anual,6.5
+tipo_tasa,fija
+frecuencia,semestral
+fecha_emision,2026-02-27
+fecha_vencimiento,2029-02-27
+valor_nominal,100
+tipo_amortizacion,Bullet (pago único al vencimiento)
+meses_pago,2, 5, 11
+minimo_operable,1
+# FLUJOS
+fecha,interes,amortizacion
+2026-11-27,4.875,0.00
+2027-05-27,3.25,0.00
+2027-11-27,3.25,0.00
+2028-05-27,3.25,0.00
+2028-11-27,3.25,0.00
+2029-02-27,1.625,100.00

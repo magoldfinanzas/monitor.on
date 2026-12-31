@@ -1,0 +1,26 @@
+# METADATOS
+emisor,Vista Energy Argentina S.A.U.
+ticker,VSCUD
+moneda,USD
+ley,AR
+cupon_anual,7.5
+tipo_tasa,fija
+frecuencia,semestral
+fecha_emision,2025-03-07
+fecha_vencimiento,2030-03-07
+valor_nominal,100
+tipo_amortizacion,Bullet (pago único al vencimiento)
+meses_pago,3, 9
+minimo_operable,1
+# FLUJOS
+fecha,interes,amortizacion
+2025-09-07,3.75,0.00
+2026-03-07,3.75,0.00
+2026-09-07,3.75,0.00
+2027-03-07,3.75,0.00
+2027-09-07,3.75,0.00
+2028-03-07,3.75,0.00
+2028-09-07,3.75,0.00
+2029-03-07,3.75,0.00
+2029-09-07,3.75,0.00
+2030-03-07,3.75,100.00

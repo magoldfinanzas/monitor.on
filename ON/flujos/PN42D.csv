@@ -1,0 +1,19 @@
+# METADATOS
+emisor,Pan American Energy S.L.
+ticker,PN42D
+moneda,USD
+ley,AR
+cupon_anual,6.0
+tipo_tasa,fija
+frecuencia,semestral
+fecha_emision,2025-10-17
+fecha_vencimiento,2027-04-17
+valor_nominal,100
+tipo_amortizacion,Bullet (pago único al vencimiento)
+meses_pago,4, 10
+minimo_operable,1
+# FLUJOS
+fecha,interes,amortizacion
+2026-04-17,3.00,0.00
+2026-10-17,3.00,0.00
+2027-04-17,3.00,100.00

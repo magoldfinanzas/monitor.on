@@ -1,0 +1,22 @@
+# METADATOS
+emisor,IRSA Inversiones y Representaciones S.A.
+ticker,IRCND
+moneda,USD
+ley,AR
+cupon_anual,5.75
+tipo_tasa,fija
+frecuencia,semestral
+fecha_emision,2024-10-23
+fecha_vencimiento,2027-10-23
+valor_nominal,100
+tipo_amortizacion,Bullet (pago único al vencimiento)
+meses_pago,4, 10
+minimo_operable,1
+# FLUJOS
+fecha,interes,amortizacion
+2025-04-23,2.875,0.00
+2025-10-23,2.875,0.00
+2026-04-23,2.875,0.00
+2026-10-23,2.875,0.00
+2027-04-23,2.875,0.00
+2027-10-23,2.875,100.00

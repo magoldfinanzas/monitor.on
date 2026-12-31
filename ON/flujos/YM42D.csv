@@ -1,0 +1,23 @@
+# METADATOS
+emisor,YPF S.A.
+ticker,YM42D
+moneda,USD
+ley,AR
+cupon_anual,7.0
+tipo_tasa,fija
+frecuencia,semestral
+fecha_emision,2025-12-02
+fecha_vencimiento,2029-03-02
+valor_nominal,100
+tipo_amortizacion,Bullet (pago único al vencimiento)
+meses_pago,3, 9
+minimo_operable,1
+# FLUJOS
+fecha,interes,amortizacion
+2026-03-02,1.75,0.00
+2026-09-02,3.50,0.00
+2027-03-02,3.50,0.00
+2027-09-02,3.50,0.00
+2028-03-02,3.50,0.00
+2028-09-02,3.50,0.00
+2029-03-02,3.50,100.00
