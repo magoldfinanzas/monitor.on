@@ -1,0 +1,612 @@
+{
+  "metadata": {
+    "descripcion": "Condiciones fijas de emisión para LECAP, BONCAP, CER cupón cero, CER con cupón y TAMAR (Opción B - esquema híbrido liviano).",
+    "fuentes": [
+      "BYMA ficha técnica (fechas de emisión y vencimiento)",
+      "BCRA API v4.0 (CER ID 30 y TAMAR TNA ID 44)",
+      "Condiciones de licitación MECON / mercado (pago final LECAP/BONCAP y margen TNA TAMAR)"
+    ],
+    "ultima_actualizacion": "2027-01-01"
+  },
+  "instrumentos": [
+    {
+      "ticker": "T15E7",
+      "tipo": "BONCAP",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2025-01-31",
+      "fecha_vto": "2027-01-15",
+      "pago_final": 161.1,
+      "tem_emision": 2.05
+    },
+    {
+      "ticker": "S29E7",
+      "tipo": "LECAP",
+      "fuente_precio": "arg_notes",
+      "fecha_emision": "2026-08-31",
+      "fecha_vto": "2027-01-29",
+      "pago_final": 111.68
+    },
+    {
+      "ticker": "S16F7",
+      "tipo": "LECAP",
+      "fuente_precio": "arg_notes",
+      "fecha_emision": "2026-11-30",
+      "fecha_vto": "2027-02-16",
+      "pago_final": 105.67
+    },
+    {
+      "ticker": "S26F7",
+      "tipo": "LECAP",
+      "fuente_precio": "arg_notes",
+      "fecha_emision": "2026-10-30",
+      "fecha_vto": "2027-02-26",
+      "pago_final": 108.37,
+      "tem_emision": 2.1
+    },
+    {
+      "ticker": "S16A7",
+      "tipo": "LECAP",
+      "fuente_precio": "arg_notes",
+      "fecha_emision": "2026-12-15",
+      "fecha_vto": "2027-04-16",
+      "pago_final": 109.86
+    },
+    {
+      "ticker": "T30A7",
+      "tipo": "BONCAP",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2025-10-31",
+      "fecha_vto": "2027-04-30",
+      "pago_final": 157.34,
+      "tem_emision": 2.55
+    },
+    {
+      "ticker": "T31Y7",
+      "tipo": "BONCAP",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2025-12-15",
+      "fecha_vto": "2027-05-31",
+      "pago_final": 151.56,
+      "tem_emision": 2.4
+    },
+    {
+      "ticker": "T30J7",
+      "tipo": "BONCAP",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2026-01-16",
+      "fecha_vto": "2027-06-30",
+      "pago_final": 156.04,
+      "tem_emision": 2.58
+    },
+    {
+      "ticker": "S16L7",
+      "tipo": "LECAP",
+      "fuente_precio": "arg_notes",
+      "fecha_emision": "2026-11-30",
+      "fecha_vto": "2027-07-16",
+      "pago_final": 120.44
+    },
+    {
+      "ticker": "S31G7",
+      "tipo": "LECAP",
+      "fuente_precio": "arg_notes",
+      "fecha_emision": "2026-12-15",
+      "fecha_vto": "2027-08-31",
+      "pago_final": 124.49
+    },
+    {
+      "ticker": "X29E7",
+      "tipo": "CER_CERO",
+      "subtipo": "LECER",
+      "fuente_precio": "arg_notes",
+      "fecha_emision": "2026-08-14",
+      "fecha_vto": "2027-01-29",
+      "cer_emision": 815.435
+    },
+    {
+      "ticker": "TZXM7",
+      "tipo": "CER_CERO",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2024-05-20",
+      "fecha_vto": "2027-03-31",
+      "cer_emision": 361.3176
+    },
+    {
+      "ticker": "TZXA7",
+      "tipo": "CER_CERO",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2025-11-28",
+      "fecha_vto": "2027-04-30",
+      "cer_emision": 652.773
+    },
+    {
+      "ticker": "TZXY7",
+      "tipo": "CER_CERO",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2025-12-15",
+      "fecha_vto": "2027-05-31",
+      "cer_emision": 661.181
+    },
+    {
+      "ticker": "TZX27",
+      "tipo": "CER_CERO",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2024-02-01",
+      "fecha_vto": "2027-06-30",
+      "cer_emision": 200.388
+    },
+    {
+      "ticker": "TZXS7",
+      "tipo": "CER_CERO",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2026-03-31",
+      "fecha_vto": "2027-09-30",
+      "cer_emision": 725.875
+    },
+    {
+      "ticker": "TZXO7",
+      "tipo": "CER_CERO",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2026-06-29",
+      "fecha_vto": "2027-10-29",
+      "cer_emision": 790.942
+    },
+    {
+      "ticker": "TZXD7",
+      "tipo": "CER_CERO",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2024-03-15",
+      "fecha_vto": "2027-12-15",
+      "cer_emision": 271.048
+    },
+    {
+      "ticker": "TZXM8",
+      "tipo": "CER_CERO",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2026-03-31",
+      "fecha_vto": "2028-03-31",
+      "cer_emision": 725.875
+    },
+    {
+      "ticker": "TZX28",
+      "tipo": "CER_CERO",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2024-02-01",
+      "fecha_vto": "2028-06-30",
+      "cer_emision": 200.388
+    },
+    {
+      "ticker": "TZXS8",
+      "tipo": "CER_CERO",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2026-03-31",
+      "fecha_vto": "2028-09-29",
+      "cer_emision": 725.875
+    },
+    {
+      "ticker": "TZXD8",
+      "tipo": "CER_CERO",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2026-06-30",
+      "fecha_vto": "2028-12-15",
+      "cer_emision": 791.49
+    },
+    {
+      "ticker": "TZXM9",
+      "tipo": "CER_CERO",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2026-03-31",
+      "fecha_vto": "2029-03-28",
+      "cer_emision": 725.875
+    },
+    {
+      "ticker": "TMF27",
+      "tipo": "TAMAR",
+      "subtipo": "BOTAMAR",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2026-02-13",
+      "fecha_vto": "2027-02-26",
+      "margen_tna": 6.5
+    },
+    {
+      "ticker": "M30A7",
+      "tipo": "TAMAR",
+      "subtipo": "LEMAR",
+      "fuente_precio": "arg_notes",
+      "fecha_emision": "2026-11-13",
+      "fecha_vto": "2027-04-30",
+      "margen_tna": 2.5
+    },
+    {
+      "ticker": "M10Y7",
+      "tipo": "TAMAR",
+      "subtipo": "LEMAR",
+      "fuente_precio": "arg_notes",
+      "fecha_emision": "2026-11-30",
+      "fecha_vto": "2027-05-10",
+      "margen_tna": 4.0
+    },
+    {
+      "ticker": "TML27",
+      "tipo": "TAMAR",
+      "subtipo": "BOTAMAR",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2026-06-30",
+      "fecha_vto": "2027-07-30",
+      "margen_tna": 5.4
+    },
+    {
+      "ticker": "TMG27",
+      "tipo": "TAMAR",
+      "subtipo": "BOTAMAR",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2026-03-31",
+      "fecha_vto": "2027-08-31",
+      "margen_tna": 6.0
+    },
+    {
+      "ticker": "TMF28",
+      "tipo": "TAMAR",
+      "subtipo": "BOTAMAR",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2026-04-20",
+      "fecha_vto": "2028-02-25",
+      "margen_tna": 6.77
+    },
+    {
+      "ticker": "TMG28",
+      "tipo": "TAMAR",
+      "subtipo": "BOTAMAR",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2026-04-30",
+      "fecha_vto": "2028-08-31",
+      "margen_tna": 6.9
+    },
+    {
+      "ticker": "TX28",
+      "tipo": "CER_CUPON",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2020-09-04",
+      "fecha_vto": "2028-11-09",
+      "cer_emision": 22.543951,
+      "cupon_real_anual": 2.25,
+      "flujos_base": [
+        {
+          "fecha": "2026-11-09",
+          "interes": 0.5625,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2027-05-09",
+          "interes": 0.45,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2027-11-09",
+          "interes": 0.3375,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2028-05-09",
+          "interes": 0.225,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2028-11-09",
+          "interes": 0.1125,
+          "amortizacion": 10.0
+        }
+      ]
+    },
+    {
+      "ticker": "TX31",
+      "tipo": "CER_CUPON",
+      "subtipo": "BONCER",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2022-05-31",
+      "fecha_vto": "2031-11-30",
+      "cer_emision": 46.913002,
+      "cupon_real_anual": 2.5,
+      "flujos_base": [
+        {
+          "fecha": "2026-11-30",
+          "interes": 1.25,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-05-30",
+          "interes": 1.25,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2027-11-30",
+          "interes": 1.125,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2028-05-30",
+          "interes": 1.0,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2028-11-30",
+          "interes": 0.875,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2029-05-30",
+          "interes": 0.75,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2029-11-30",
+          "interes": 0.625,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2030-05-30",
+          "interes": 0.5,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2030-11-30",
+          "interes": 0.375,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2031-05-30",
+          "interes": 0.25,
+          "amortizacion": 10.0
+        },
+        {
+          "fecha": "2031-11-30",
+          "interes": 0.125,
+          "amortizacion": 10.0
+        }
+      ]
+    },
+    {
+      "ticker": "DICP",
+      "tipo": "CER_CUPON",
+      "subtipo": "DISCOUNT",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2003-12-31",
+      "fecha_vto": "2033-12-31",
+      "cer_emision": 1.456799,
+      "cupon_real_anual": 5.83,
+      "factor_capitalizacion": 1.270838,
+      "flujos_base": [
+        {
+          "fecha": "2026-12-31",
+          "interes": 2.7784,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2027-06-30",
+          "interes": 2.5931,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2027-12-31",
+          "interes": 2.4079,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2028-06-30",
+          "interes": 2.2227,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2028-12-31",
+          "interes": 2.0375,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2029-06-30",
+          "interes": 1.8522,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2029-12-31",
+          "interes": 1.667,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2030-06-30",
+          "interes": 1.4818,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2030-12-31",
+          "interes": 1.2966,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2031-06-30",
+          "interes": 1.1113,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2031-12-31",
+          "interes": 0.9261,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2032-06-30",
+          "interes": 0.7409,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2032-12-31",
+          "interes": 0.5557,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2033-06-30",
+          "interes": 0.3704,
+          "amortizacion": 6.3542
+        },
+        {
+          "fecha": "2033-12-31",
+          "interes": 0.1852,
+          "amortizacion": 6.3542
+        }
+      ]
+    },
+    {
+      "ticker": "PARP",
+      "tipo": "CER_CUPON",
+      "subtipo": "PAR",
+      "fuente_precio": "arg_bonds",
+      "fecha_emision": "2003-12-31",
+      "fecha_vto": "2038-12-31",
+      "cer_emision": 1.456799,
+      "cupon_real_anual": "1.77-2.48",
+      "flujos_base": [
+        {
+          "fecha": "2026-09-30",
+          "interes": 0.885,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-03-31",
+          "interes": 0.885,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-09-30",
+          "interes": 0.885,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-03-31",
+          "interes": 0.885,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-09-30",
+          "interes": 0.885,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-03-31",
+          "interes": 0.885,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-09-30",
+          "interes": 1.24,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2030-03-31",
+          "interes": 1.178,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2030-09-30",
+          "interes": 1.116,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2031-03-31",
+          "interes": 1.054,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2031-09-30",
+          "interes": 0.992,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2032-03-31",
+          "interes": 0.93,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2032-09-30",
+          "interes": 0.868,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2033-03-31",
+          "interes": 0.806,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2033-09-30",
+          "interes": 0.744,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2034-03-31",
+          "interes": 0.682,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2034-09-30",
+          "interes": 0.62,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2035-03-31",
+          "interes": 0.558,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2035-09-30",
+          "interes": 0.496,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2036-03-31",
+          "interes": 0.434,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2036-09-30",
+          "interes": 0.372,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2037-03-31",
+          "interes": 0.31,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2037-09-30",
+          "interes": 0.248,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2038-03-31",
+          "interes": 0.186,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2038-09-30",
+          "interes": 0.124,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2038-12-31",
+          "interes": 0.031,
+          "amortizacion": 5.0
+        }
+      ]
+    }
+  ]
+}
